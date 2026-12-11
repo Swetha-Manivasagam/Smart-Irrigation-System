@@ -72,13 +72,6 @@ smart-irrigation-github/
     └── HARDWARE_AND_CALIBRATION.md
 ```
 
-## Project contributors
-
-- Swetha Manivasagam
-- A Gopika Sri
-- Simon Siju
-- Lakshitha Prasad Jayachitra
-- Ritesh Kumar
 
 ## Future improvements
 
